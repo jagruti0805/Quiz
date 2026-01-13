@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dd88a4, #bfaeec);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.app-container {
+    text-align: center;
+}
+
+.app-title {
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.quiz-box {
+    width: 340px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+#timer {
+    color: #ff5252;
+    margin-bottom: 10px;
+}
+
+#question {
+    margin-bottom: 15px;
+    color: #222;
+}
+.options button {
+    width: 100%;
+    padding: 12px;
+    margin: 6px 0;
+    border: none;
+    background: #4a6cff;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.options button:hover {
+    background: #3549c9;
+}
+
+.options button.correct {
+    background: #008f3b;
+}
+
+.options button.wrong {
+    background: #c91603;
+}
+
+#nextBtn {
+    margin: 20px auto 0;  
+    padding: 12px 28px;
+    border: none;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    display: none;         
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+    transition: all 0.3s ease;
+}
+
+
+#nextBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.35);
+}
+
+#nextBtn:active {
+    transform: scale(0.95);
+}
+
+.restart {
+    margin: 20px auto 0;
+    padding: 12px 28px;
+    border: none;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    display: block;   
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+    transition: all 0.3s ease;
+}
+
+.restart:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.35);
+}
